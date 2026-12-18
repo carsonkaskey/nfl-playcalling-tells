@@ -14,7 +14,7 @@ Using 5 seasons of play-by-play data (`nflreadr`) across all 160 team-seasons (2
 
 Offenses with a high-tell score can still be elite (BUF 2025), while low-tell offenses can also be a top offense in the league (DET 2024). This shows that an offense's overall talent and execution outweigh the effect of predictable play call patterns.
 
-![Tell Score vs EPA per Play](plots/tell_vs_epa_scatter.png)
+![Tell Score vs EPA per Play](tell_vs_epa_scatter.png)
 
 ---
 
